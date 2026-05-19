@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.python-version
+*.egg-info/
+
+# uv
+uv.lock
+
+# Project
+samples/
+output*/
+models/
+*.mp4
+*.mov
+*.MP4
+*.pt
+*.npz
+.env
+
+# OS
+.DS_Store
+
+# Editors
+.vscode/
+.idea/

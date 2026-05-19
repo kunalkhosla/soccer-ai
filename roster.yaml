@@ -1,0 +1,26 @@
+# Roster for Fourtified Saturday Morning Football (4K match).
+# Jersey numbers observed in OCR: 1, 4, 6, 8, 10, 14, 19.
+# Made-up British names — replace with real ones.
+team: Fourtified FC (sample)
+season: 2026-spring
+players:
+  - { id: jamie,   name: "Jamie Holt",     jersey: 1,  team: home }
+  - { id: callum,  name: "Callum Reid",    jersey: 2,  team: home }
+  - { id: ben,     name: "Ben Clarke",     jersey: 3,  team: home }
+  - { id: dan,     name: "Dan Marsh",      jersey: 4,  team: home }
+  - { id: tom,     name: "Tom Ellis",      jersey: 5,  team: home }
+  - { id: liam,    name: "Liam Grant",     jersey: 6,  team: home }
+  - { id: kyle,    name: "Kyle Barker",    jersey: 7,  team: home }
+  - { id: noah,    name: "Noah Shaw",      jersey: 8,  team: home }
+  - { id: alex,    name: "Alex Drew",      jersey: 9,  team: home }
+  - { id: mason,   name: "Mason Fox",      jersey: 10, team: home }
+  - { id: ryan,    name: "Ryan Cole",      jersey: 11, team: away }
+  - { id: jake,    name: "Jake Warren",    jersey: 12, team: away }
+  - { id: ethan,   name: "Ethan Cross",    jersey: 13, team: away }
+  - { id: oliver,  name: "Oliver Lane",    jersey: 14, team: away }
+  - { id: harry,   name: "Harry Stone",    jersey: 15, team: away }
+  - { id: charlie, name: "Charlie Vann",   jersey: 16, team: away }
+  - { id: george,  name: "George Hunt",    jersey: 17, team: away }
+  - { id: leo,     name: "Leo Price",      jersey: 18, team: away }
+  - { id: finn,    name: "Finn Nash",      jersey: 19, team: away }
+  - { id: max,     name: "Max Burns",      jersey: 20, team: away }
